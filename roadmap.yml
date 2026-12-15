@@ -1,6 +1,6 @@
 scope: product
-name: SIM LM
+name: SIE LM
 milestones:
   - version: v1.0.0
     features:
-      - https://github.com/poesis-cloud/sim-lm/issues/1
+      - https://github.com/poesis-cloud/sie-lm/issues/1

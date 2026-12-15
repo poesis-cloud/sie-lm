@@ -1,6 +1,6 @@
-# SIM LM
+# SIE LM
 
-The language model of **SIM (Systemic Intelligence Model)**, a solution of the Poesis platform.
+The language model of **SIE (Systemic Intelligence Engine)**, a solution of the Poesis platform.
 
 ## License
 
